@@ -1,4 +1,6 @@
-package uk.ac.westminster.products_api;
+package uk.ac.westminster.products_api.model;
+
+import uk.ac.westminster.products_api.Discountable;
 
 // PhysicalProduct IS-A Product.
 public class PhysicalProduct extends Product implements Discountable {
